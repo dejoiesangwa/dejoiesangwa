@@ -107,7 +107,7 @@ You can explore my repositories to see what I'm building and learning.
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="www.linkedin.com/in/sangwa-de-joie">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="www.linkedin.com/in/sangwa-de-joie" alt="LinkedIn" />
   </a>
 </p>
 
