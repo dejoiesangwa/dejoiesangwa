@@ -60,26 +60,6 @@ I enjoy working on projects, exploring different technologies, and finding bette
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,linux,docker,postman,figma" alt="Development tools" />
 </p>
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api?username=dejoiesangwa&show_icons=true&theme=tokyonight&hide_border=true"
-    alt="GitHub statistics"
-  />
-  <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=dejoiesangwa&layout=compact&theme=tokyonight&hide_border=true"
-    alt="Most used languages"
-  />
-</p>
-
----
-
 ## 🚀 What I'm Working Toward
 
 I'm focused on improving my software development skills, building projects that help me learn, and becoming better at designing and developing applications.
